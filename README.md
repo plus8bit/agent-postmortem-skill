@@ -40,7 +40,7 @@ The skill enforces a strict completion pipeline:
 ## Quickstart
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/agent-postmortem-skill.git
+git clone https://github.com/plus8bit/agent-postmortem-skill.git
 cd agent-postmortem-skill
 ```
 
