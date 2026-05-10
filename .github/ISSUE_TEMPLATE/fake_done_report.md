@@ -7,7 +7,7 @@ assignees: ""
 ---
 
 **Agent/Model Used:**
-(e.g., Claude 3.5 Sonnet via Cursor, GPT-4o via CLI)
+(Claude Opus 4.6(Thinking))
 
 **The Task:**
 What did you ask the agent to do?
